@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo_1.webp" alt="Logo 1" width="32%" align="middle" />
+  <img src="./assets/logo_1.webp" alt="Logo 1" width="25%" align="middle" />
   <img src="./assets/lyrics_1.svg" alt="Lyrics 1" width="65%" align="middle" />
 </p>
 
@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="./assets/lyrics_3.svg" alt="Lyrics 3" width="65%" align="middle" />
-  <img src="./assets/logo_2.webp" alt="Logo 2" width="32%" align="middle" />
+  <img src="./assets/logo_2.webp" alt="Logo 2" width="25%" align="middle" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/logo_3.webp" alt="Logo 3" width="32%" align="middle" />
+  <img src="./assets/logo_3.webp" alt="Logo 3" width="25%" align="middle" />
   <img src="./assets/lyrics_5.svg" alt="Lyrics 5" width="65%" align="middle" />
 </p>
 
@@ -27,7 +27,7 @@
 
 <p align="center">
   <img src="./assets/lyrics_7.svg" alt="Lyrics 7" width="65%" align="middle" />
-  <img src="./assets/logo_4.webp" alt="Logo 4" width="32%" align="middle" />
+  <img src="./assets/logo_4.webp" alt="Logo 4" width="25%" align="middle" />
 </p>
 
 <p align="center">
@@ -35,6 +35,6 @@
 </p>
 
 <p align="center">
-  <img src="./assets/logo_5.webp" alt="Logo 5" width="32%" align="middle" />
+  <img src="./assets/logo_5.webp" alt="Logo 5" width="25%" align="middle" />
   <img src="./assets/lyrics_9.svg" alt="Lyrics 9" width="65%" align="middle" />
 </p>
