@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/lyrics_2.svg" alt="Lyrics 2" width="98%" align="middle" />
+  <img src="./assets/lyrics_2.svg" alt="Lyrics 2" width="65%" align="middle" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/lyrics_4.svg" alt="Lyrics 4" width="98%" align="middle" />
+  <img src="./assets/lyrics_4.svg" alt="Lyrics 4" width="65%" align="middle" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/lyrics_6.svg" alt="Lyrics 6" width="98%" align="middle" />
+  <img src="./assets/lyrics_6.svg" alt="Lyrics 6" width="65%" align="middle" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/lyrics_8.svg" alt="Lyrics 8" width="98%" align="middle" />
+  <img src="./assets/lyrics_8.svg" alt="Lyrics 8" width="65%" align="middle" />
 </p>
 
 <p align="center">
