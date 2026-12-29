@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256" width="512" height="256" role="img" aria-label="Part 1">
+  <style>
+    .text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      fill: #000000;
+      text-anchor: middle;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .text {
+        fill: #ffffff;
+      }
+    }
+  </style>
+
+  <text class="text" x="256" y="32">
+    <tspan x="256" dy="0">And, oh, it's hard to see you, but I wish you were right here</tspan>
+    <tspan x="256" dy="24">Oh, it's hard to leave you when I get you everywhere</tspan>
+    <tspan x="256" dy="24">All this time I'm thinking we could never be a pair</tspan>
+    <tspan x="256" dy="24">Oh, no, I don't need you, but I miss you, come here</tspan>
+    <tspan x="256" dy="24">And, oh, it's hard to see you but I wish you were right here</tspan>
+    <tspan x="256" dy="24">Oh, it's hard to leave you when I get you everywhere</tspan>
+    <tspan x="256" dy="24">All this time, I'm thinking I'm strong enough to sink it</tspan>
+    <tspan x="256" dy="24">Oh, no, I don't need you, but I miss you, come here</tspan>
+  </text>
+</svg>

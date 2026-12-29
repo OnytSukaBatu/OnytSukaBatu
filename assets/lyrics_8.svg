@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256" width="512" height="256" role="img" aria-label="Part 1">
+  <style>
+    .text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      fill: #000000;
+      text-anchor: middle;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .text {
+        fill: #ffffff;
+      }
+    }
+  </style>
+
+  <text class="text" x="256" y="32">
+    <tspan x="256" dy="0">You gotta say that you're sorry at the end of the night</tspan>
+    <tspan x="256" dy="24">Wake up in the morning, everything's alright</tspan>
+    <tspan x="256" dy="24">At the end of the story, you're holdin' me tight</tspan>
+    <tspan x="256" dy="24">I don't need to worry, am I out of my mind?</tspan>
+  </text>
+</svg>
